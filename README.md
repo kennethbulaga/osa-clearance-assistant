@@ -1,6 +1,6 @@
 # OSA Clearance Assistant
 
-A Chrome extension (Manifest V3) for batch clearing and unclearing student e-clearance records directly from an active OSA admin portal session.
+A Chrome extension (Manifest V3) for batch clearing and unclearing student e-clearance records directly from an active admin portal session, built for the **Office of Student Affairs (OSA)** and the **Supreme Student Council (SSC)**.
 
 ## Features
 
