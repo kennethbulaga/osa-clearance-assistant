@@ -1,0 +1,16 @@
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Chrome extension packaging & private keys
+*.crx
+*.pem
+*.zip
+
+# Local student ID lists / exports (never commit real student data)
+*.csv
+*ids*.json
+*students*.json
+.env*
